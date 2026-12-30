@@ -108,7 +108,7 @@ class ResultsRange(QWidget):
     Z_axis_selected = pyqtSignal()
     align_camera = pyqtSignal()
     twoD_display_requested = pyqtSignal()
-    save_display = pyqtSignal(bool)
+    save_display = pyqtSignal()
     postscript_requested = pyqtSignal()
     doubleValueChanged = pyqtSignal(float)
     update_requested = pyqtSignal()
